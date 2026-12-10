@@ -1,3 +1,8 @@
+# Circularity Triage Web Tool
+
+A prototype of a circularity triage app that helps to diagnose the faults in electronics. Prototype covers Xbox 360 E
+You can see the the data structure for a product in flow.js files
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
